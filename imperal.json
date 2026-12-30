@@ -1,6 +1,6 @@
 {
   "manifest_schema_version": 3,
-  "sdk_version": "5.11.0",
+  "sdk_version": "6.21.0",
   "app_id": "ansible-automation-platform-connector",
   "version": "0.1.0",
   "name": "Ansible Automation Platform",
@@ -224,17 +224,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -300,8 +295,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "ProviderConnectionList",
@@ -340,17 +333,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -418,8 +406,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -467,6 +453,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -555,7 +542,6 @@
             },
             "required": [
               "id",
-              "title",
               "name"
             ],
             "title": "JobTemplate",
@@ -565,17 +551,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -646,8 +627,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "JobTemplateList",
@@ -694,6 +673,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -782,7 +762,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "JobTemplate",
@@ -873,6 +852,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -961,7 +941,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "JobTemplate",
@@ -1034,6 +1013,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1122,7 +1102,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "JobTemplate",
@@ -1167,17 +1146,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1245,8 +1219,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -1303,17 +1275,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1373,8 +1340,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "status",
           "job_id"
         ],
@@ -1429,6 +1394,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1509,7 +1475,6 @@
             },
             "required": [
               "id",
-              "title",
               "status",
               "name"
             ],
@@ -1520,17 +1485,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1601,8 +1561,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "JobList",
@@ -1649,6 +1607,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1729,7 +1688,6 @@
         },
         "required": [
           "id",
-          "title",
           "status",
           "name"
         ],
@@ -1779,17 +1737,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1856,8 +1809,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "job_id",
           "output"
         ],
@@ -1907,6 +1858,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1987,7 +1939,6 @@
         },
         "required": [
           "id",
-          "title",
           "status",
           "name"
         ],
@@ -2033,17 +1984,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2103,8 +2049,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "status",
           "job_id"
         ],
@@ -2156,17 +2100,12 @@
           "BulkJobResultItem": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2238,8 +2177,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "job_id",
               "ok"
             ],
@@ -2250,17 +2187,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2326,8 +2258,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "BulkJobResult",
@@ -2383,6 +2313,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2466,7 +2397,6 @@
             },
             "required": [
               "id",
-              "title",
               "event"
             ],
             "title": "JobEvent",
@@ -2476,17 +2406,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2552,8 +2477,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "JobEventList",
@@ -2601,6 +2524,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2650,7 +2574,6 @@
             },
             "required": [
               "id",
-              "title",
               "name"
             ],
             "title": "WorkflowJobTemplate",
@@ -2660,17 +2583,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2741,8 +2659,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "WorkflowJobTemplateList",
@@ -2789,6 +2705,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2838,7 +2755,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "WorkflowJobTemplate",
@@ -2899,6 +2815,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2948,7 +2865,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "WorkflowJobTemplate",
@@ -2993,17 +2909,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3071,8 +2982,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -3123,17 +3032,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3193,8 +3097,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "status",
           "job_id"
         ],
@@ -3249,6 +3151,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -3314,7 +3217,6 @@
             },
             "required": [
               "id",
-              "title",
               "status",
               "name"
             ],
@@ -3325,17 +3227,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3406,8 +3303,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "WorkflowJobList",
@@ -3456,6 +3351,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -3538,8 +3434,7 @@
               }
             },
             "required": [
-              "id",
-              "title"
+              "id"
             ],
             "title": "WorkflowNode",
             "type": "object",
@@ -3548,17 +3443,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3624,8 +3514,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "WorkflowNodeList",
@@ -3673,6 +3561,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -3733,7 +3622,6 @@
             },
             "required": [
               "id",
-              "title",
               "status",
               "name"
             ],
@@ -3744,17 +3632,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3820,8 +3703,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "WorkflowApprovalList",
@@ -3866,17 +3747,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3944,8 +3820,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -3990,17 +3864,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4068,8 +3937,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -4117,6 +3984,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -4176,7 +4044,6 @@
             },
             "required": [
               "id",
-              "title",
               "name"
             ],
             "title": "Project",
@@ -4186,17 +4053,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4267,8 +4129,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "ProjectList",
@@ -4315,6 +4175,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4374,7 +4235,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "Project",
@@ -4453,6 +4313,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4512,7 +4373,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "Project",
@@ -4579,6 +4439,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4638,7 +4499,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "Project",
@@ -4683,17 +4543,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4761,8 +4616,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -4807,17 +4660,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4885,8 +4733,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -4934,6 +4780,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -5007,7 +4854,6 @@
             },
             "required": [
               "id",
-              "title",
               "name"
             ],
             "title": "Inventory",
@@ -5017,17 +4863,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -5098,8 +4939,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "InventoryList",
@@ -5146,6 +4985,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -5219,7 +5059,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "Inventory",
@@ -5280,6 +5119,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -5353,7 +5193,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "Inventory",
@@ -5414,6 +5253,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -5487,7 +5327,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "Inventory",
@@ -5532,17 +5371,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -5610,8 +5444,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -5667,6 +5499,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -5740,7 +5573,6 @@
             },
             "required": [
               "id",
-              "title",
               "name"
             ],
             "title": "Host",
@@ -5750,17 +5582,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -5831,8 +5658,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "HostList",
@@ -5899,6 +5724,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -5972,7 +5798,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "Host",
@@ -6039,6 +5864,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -6112,7 +5938,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "Host",
@@ -6157,17 +5982,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -6235,8 +6055,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -6285,6 +6103,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -6353,7 +6172,6 @@
             },
             "required": [
               "id",
-              "title",
               "name"
             ],
             "title": "Group",
@@ -6363,17 +6181,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -6439,8 +6252,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "GroupList",
@@ -6501,6 +6312,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -6569,7 +6381,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "Group",
@@ -6614,17 +6425,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -6692,8 +6498,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -6742,6 +6546,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -6803,7 +6608,6 @@
             },
             "required": [
               "id",
-              "title",
               "name"
             ],
             "title": "InventorySource",
@@ -6813,17 +6617,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -6889,8 +6688,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "InventorySourceList",
@@ -6935,17 +6732,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -7013,8 +6805,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -7062,6 +6852,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -7130,7 +6921,6 @@
             },
             "required": [
               "id",
-              "title",
               "name"
             ],
             "title": "Credential",
@@ -7140,17 +6930,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -7221,8 +7006,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "CredentialList",
@@ -7269,6 +7052,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -7337,7 +7121,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "Credential",
@@ -7404,6 +7187,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -7472,7 +7256,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "Credential",
@@ -7517,17 +7300,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -7595,8 +7373,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -7637,6 +7413,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -7700,7 +7477,6 @@
             },
             "required": [
               "id",
-              "title",
               "name"
             ],
             "title": "CredentialType",
@@ -7710,17 +7486,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -7786,8 +7557,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "CredentialTypeList",
@@ -7835,6 +7604,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -7920,7 +7690,6 @@
             },
             "required": [
               "id",
-              "title",
               "name"
             ],
             "title": "Schedule",
@@ -7930,17 +7699,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -8006,8 +7770,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "ScheduleList",
@@ -8068,6 +7830,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -8153,7 +7916,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "Schedule",
@@ -8208,6 +7970,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -8293,7 +8056,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "Schedule",
@@ -8338,17 +8100,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -8416,8 +8173,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -8465,6 +8220,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -8521,7 +8277,6 @@
             },
             "required": [
               "id",
-              "title",
               "name"
             ],
             "title": "Organization",
@@ -8531,17 +8286,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -8607,8 +8357,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "OrganizationList",
@@ -8663,6 +8411,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -8719,7 +8468,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "Organization",
@@ -8767,6 +8515,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -8842,7 +8591,6 @@
             },
             "required": [
               "id",
-              "title",
               "name"
             ],
             "title": "Team",
@@ -8852,17 +8600,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -8928,8 +8671,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "TeamList",
@@ -8984,6 +8725,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -9059,7 +8801,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "Team",
@@ -9107,6 +8848,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -9180,7 +8922,6 @@
             },
             "required": [
               "id",
-              "title",
               "username"
             ],
             "title": "AAPUser",
@@ -9190,17 +8931,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -9266,8 +9002,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "AAPUserList",
@@ -9340,6 +9074,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -9413,7 +9148,6 @@
         },
         "required": [
           "id",
-          "title",
           "username"
         ],
         "title": "AAPUser",
@@ -9458,17 +9192,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -9536,8 +9265,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -9610,6 +9337,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -9666,7 +9394,6 @@
         },
         "required": [
           "id",
-          "title",
           "status"
         ],
         "title": "AdHocCommand",
@@ -9714,6 +9441,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -9770,7 +9498,6 @@
             },
             "required": [
               "id",
-              "title",
               "status"
             ],
             "title": "AdHocCommand",
@@ -9780,17 +9507,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -9856,8 +9578,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "AdHocCommandList",
@@ -9898,6 +9618,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -9966,7 +9687,6 @@
             },
             "required": [
               "id",
-              "title",
               "name"
             ],
             "title": "NotificationTemplate",
@@ -9976,17 +9696,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -10052,8 +9767,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "NotificationTemplateList",
@@ -10120,6 +9833,7 @@
             "type": "integer"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -10188,7 +9902,6 @@
         },
         "required": [
           "id",
-          "title",
           "name"
         ],
         "title": "NotificationTemplate",
@@ -10233,17 +9946,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -10311,8 +10019,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -10357,17 +10063,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -10435,8 +10136,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok"
         ],
         "title": "DeleteResult",
@@ -10477,6 +10176,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -10555,7 +10255,6 @@
             },
             "required": [
               "id",
-              "title",
               "hostname"
             ],
             "title": "Instance",
@@ -10565,17 +10264,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -10641,8 +10335,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "InstanceList",
@@ -10683,6 +10375,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -10751,7 +10444,6 @@
             },
             "required": [
               "id",
-              "title",
               "name"
             ],
             "title": "InstanceGroup",
@@ -10761,17 +10453,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -10837,8 +10524,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "InstanceGroupList",
@@ -10879,6 +10564,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -10947,7 +10633,6 @@
             },
             "required": [
               "id",
-              "title",
               "name"
             ],
             "title": "ExecutionEnvironment",
@@ -10957,17 +10642,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -11033,8 +10713,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "ExecutionEnvironmentList",
@@ -11082,6 +10760,7 @@
                 "type": "integer"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -11160,7 +10839,6 @@
             },
             "required": [
               "id",
-              "title",
               "operation"
             ],
             "title": "ActivityStreamEntry",
@@ -11170,17 +10848,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -11246,8 +10919,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "items"
         ],
         "title": "ActivityStreamList",
@@ -11284,17 +10955,12 @@
           "AuditRow": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -11371,8 +11037,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "job_template_name",
               "last_status"
             ],
@@ -11383,17 +11047,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -11473,8 +11132,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "generated_at",
           "rows"
         ],
@@ -11492,7 +11149,7 @@
   "signals": [],
   "schedules": [],
   "required_scopes": [],
-  "icon_size_bytes": 196,
+  "icon_size_bytes": 794,
   "lifecycle": {
     "health_check": {
       "interval_sec": 60
@@ -11511,15 +11168,6 @@
   ],
   "panels": [
     {
-      "panel_id": "secrets",
-      "slot": "right",
-      "title": "Secrets",
-      "tree": {},
-      "icon": "KeyRound",
-      "refresh": "manual",
-      "center_overlay": false
-    },
-    {
       "panel_id": "ansible_connect",
       "slot": "left",
       "title": "Ansible",
@@ -11527,6 +11175,8 @@
       "icon": "⚙️",
       "refresh": "manual",
       "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60,
       "default_width": 320,
       "min_width": 260,
       "max_width": 420
@@ -11538,7 +11188,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ansible_center",
@@ -11547,7 +11199,9 @@
       "tree": {},
       "icon": "⚙️",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ansible_settings",
@@ -11556,7 +11210,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": false
+      "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     }
   ],
   "pricing": {
